@@ -1,0 +1,13 @@
+.eventCard{
+    border:3px solid blue;
+    padding:20px;
+    margin:30px;
+}
+
+input{
+    outline:2px solid red;
+}
+
+.hidden{
+    visibility:hidden;
+}

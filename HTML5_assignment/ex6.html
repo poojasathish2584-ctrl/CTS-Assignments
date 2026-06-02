@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Event Feedback</title>
+
+<script>
+
+function validatePhone() {
+    let phone = document.getElementById("phone").value;
+
+    if(phone.length != 10){
+        alert("Enter a valid 10-digit phone number");
+    }
+}
+
+function showFee() {
+
+    let event = document.getElementById("event").value;
+
+    if(event=="Music"){
+        document.getElementById("fee").innerHTML="Fee: ₹100";
+    }
+
+    else if(event=="Sports"){
+        document.getElementById("fee").innerHTML="Fee: ₹150";
+    }
+
+    else{
+        document.getElementById("fee").innerHTML="Fee: ₹200";
+    }
+}
+
+function submitForm(){
+    alert("Feedback Submitted Successfully");
+}
+
+function enlarge(img){
+    img.style.width="300px";
+}
+
+function countChar(){
+    let len=document.getElementById("feedback").value.length;
+
+    document.getElementById("count").innerHTML=
+    "Characters: "+len;
+}
+
+</script>
+
+</head>
+
+<body>
+
+<h2>Event Feedback Form</h2>
+
+Phone Number:
+
+<input type="text"
+id="phone"
+onblur="validatePhone()">
+
+<br><br>
+
+Select Event:
+
+<select id="event"
+onchange="showFee()">
+
+<option>Music</option>
+<option>Sports</option>
+<option>Food Festival</option>
+
+</select>
+
+<p id="fee"></p>
+
+<img src="https://via.placeholder.com/150"
+ondblclick="enlarge(this)">
+
+<br><br>
+
+<textarea
+id="feedback"
+onkeyup="countChar()">
+</textarea>
+
+<p id="count">
+Characters: 0
+</p>
+
+<button onclick="submitForm()">
+Submit
+</button>
+
+</body>
+</html>

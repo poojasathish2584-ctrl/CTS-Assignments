@@ -1,0 +1,12 @@
+body{
+    background-color:rgba(200,200,255,0.8);
+}
+
+h1{
+    color:#ff0000;
+
+    background:linear-gradient(to right,
+    blue,cyan);
+
+    padding:20px;
+}
